@@ -20,3 +20,4 @@ I am **Muhammad Abdullah Qayyum** (`ABDULLAH.DEV`), a **Full-Stack Web Developer
 - Portfolio: [https://abdullah.zafarclothhouse.com/](https://abdullah.zafarclothhouse.com/)
 - Email: `abdullahqayyum622@gmail.com`
 - WhatsApp / Phone: `+92 330 5968731`
+- Instagram: [@abdullah._.2381](https://www.instagram.com/abdullah._.2381/)
